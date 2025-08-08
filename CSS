@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ro'yhatlar</title>
+</head>
+<body>
+
+  <h1 style="color: yellow; background-color: blue; text-align: center; border-top-right-radius:30px; border-bottom-left-radius:30px; border:3px solid blue;">
+    Assalomu alekum
+  </h1>
+
+  <br><br><br>
+
+  <h2 style="color:red; background-color:black; text-align:center; border-bottom-left-radius:100px; border-top-right-radius:100px; border:3px solid yellow;">
+    CSS veb-sahifaning tashqi ko'rinishiga ishlov beradi. CSS dan foydalanib siz, matnning rangini, shriftlarning uslubini, paragraflar orasidagi bo'shliqni, ustunlarning o'lchamlari va joylashishini, fon rasmlari yoki ranglarning qanday ishlatilishini, sxemaning tuzilishini, turli xil qurilmalar va ekran o'lchamlari uchun dispeyning o'zgarishini boshqarishingiz mumkin. Shuningdek, turli xil effektlarni ham.
+  </h2>
+
+  <br><br>
+
+  <h2 style="width:30%; border-left:2px solid black; border-right: 2px solid black; text-align: center;">
+    CSS ni 3 xil usulda ulab<br>ishlatsa bo‘ladi
+  </h2>
+
+  <ol>
+    <li style="color:red;">Inline</li>
+    <li style="color:blue;">Internal</li>
+    <li style="color:green;">External</li>
+  </ol>
+
+</body>
+</html>
